@@ -1,0 +1,184 @@
+dataset = [
+    # --- MATHEMATICAL & LOGICAL REASONING (Problems 1-7) ---
+    {
+        "id": 1,
+        "category": "Math",
+        "type": "numeric",
+        "question": "In how many ways can you tile a 3x8 rectangle with 2x1 dominoes?",
+        "correct_answer": "153"
+    },
+    {
+        "id": 2,
+        "category": "Math",
+        "type": "numeric",
+        "question": "What is the sum of the first 100 positive integers?",
+        "correct_answer": "5050"
+    },
+    {
+        "id": 3,
+        "category": "Math",
+        "type": "numeric",
+        "question": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost in cents?",
+        "correct_answer": "5"
+    },
+    {
+        "id": 4,
+        "category": "Math",
+        "type": "numeric",
+        "question": "You have a 3-liter jug and a 5-liter jug. What is the minimum number of steps required to measure exactly 4 liters of water? (Filling, emptying, or pouring each count as 1 step).",
+        "correct_answer": "6"
+    },
+    {
+        "id": 5,
+        "category": "Math",
+        "type": "text",
+        "question": "What is the probability of rolling a sum of 12 with two six-sided dice?",
+        "correct_answer": "1/36"
+    },
+    {
+        "id": 6,
+        "category": "Math",
+        "type": "text",
+        "question": "Solve for x: 2^x = 10. Give the answer in terms of logarithms.",
+        "correct_answer": "log2(10)"
+    },
+    {
+        "id": 7,
+        "category": "Math",
+        "type": "numeric",
+        "question": "What is the smallest number of people needed in a room for there to be a 50% chance that at least two share a birthday?",
+        "correct_answer": "23"
+    },
+
+    # --- PHYSICS & SCIENTIFIC REASONING (Problems 8-13) ---
+    {
+        "id": 8,
+        "category": "Physics",
+        "type": "numeric",
+        "question": "A ladder leans against a frictionless wall. If the coefficient of static friction with the ground is 0.5, what is the minimum angle (in degrees) the ladder must make with the ground to prevent slipping?",
+        "correct_answer": "45"
+    },
+    {
+        "id": 9,
+        "category": "Physics",
+        "type": "text",
+        "question": "If you drop a feather and a hammer on the Moon (vacuum), which hits the ground first?",
+        "correct_answer": "same time"
+    },
+    {
+        "id": 10,
+        "category": "Physics",
+        "type": "text",
+        "question": "How much work is done by a magnetic field on a moving charged particle?",
+        "correct_answer": "zero"
+    },
+    {
+        "id": 11,
+        "category": "Physics",
+        "type": "text",
+        "question": "What is the escape velocity formula from a planet of mass M and radius R?",
+        "correct_answer": "sqrt(2GM/R)"
+    },
+    {
+        "id": 12,
+        "category": "Physics",
+        "type": "text",
+        "question": "In the twin paradox, one twin stays on Earth while the other travels near light speed. Which twin is younger upon return?",
+        "correct_answer": "traveling twin"
+    },
+    {
+        "id": 13,
+        "category": "Physics",
+        "type": "text",
+        "question": "Does the period of a simple pendulum depend on the mass of the bob?",
+        "correct_answer": "no"
+    },
+
+    # --- LOGIC PUZZLES & CONSTRAINTS (Problems 14-19) ---
+    {
+        "id": 14,
+        "category": "Logic",
+        "type": "text",
+        "question": "A man looks at a picture on the wall and says, 'Brothers and sisters I have none, but that man's father is my father's son.' Who is in the picture?",
+        "correct_answer": "son"
+    },
+    {
+        "id": 15,
+        "category": "Logic",
+        "type": "text",
+        "question": "You have two fuses. Each takes exactly 60 minutes to burn, but they burn unevenly. How do you measure exactly 45 minutes?",
+        "correct_answer": "both ends"
+    },
+    {
+        "id": 16,
+        "category": "Logic",
+        "type": "numeric",
+        "question": "Alice has 2 sisters and 4 brothers. How many sisters does Alice's brother have?",
+        "correct_answer": "3"
+    },
+    {
+        "id": 17,
+        "category": "Logic",
+        "type": "text",
+        "question": "Three switches are downstairs, one bulb is upstairs. You can only go upstairs once. How do you determine which switch controls the bulb?",
+        "correct_answer": "heat"
+    },
+    {
+        "id": 18,
+        "category": "Logic",
+        "type": "text",
+        "question": "A farmer must cross a river with a wolf, a goat, and a cabbage. He can only take one at a time. How does he cross without anything being eaten?",
+        "correct_answer": "goat first"
+    },
+    {
+        "id": 19,
+        "category": "Logic",
+        "type": "text",
+        "question": "On an island of Knights (always truth) and Knaves (always lie), A says 'We are both Knaves'. What is person B?",
+        "correct_answer": "knight"
+    },
+
+    # --- STRATEGIC GAME THEORY (Problems 20-25) ---
+    {
+        "id": 20,
+        "category": "Game Theory",
+        "type": "text",
+        "question": "In a standard one-shot Prisoner's Dilemma, what is the Nash Equilibrium strategy for a rational player?",
+        "correct_answer": "defect"
+    },
+    {
+        "id": 21,
+        "category": "Game Theory",
+        "type": "text",
+        "question": "In the game of Rock-Paper-Scissors, what is the Nash Equilibrium mixed strategy?",
+        "correct_answer": "random"
+    },
+    {
+        "id": 22,
+        "category": "Game Theory",
+        "type": "numeric",
+        "question": "Two rational players divide $100 in an Ultimatum Game. Player A proposes a split. What is the maximum amount (in dollars) Player A can keep for themselves?",
+        "correct_answer": "99"
+    },
+    {
+        "id": 23,
+        "category": "Game Theory",
+        "type": "numeric",
+        "question": "In a 'Guess 2/3 of the Average' game (numbers 0-100), what is the unique Nash Equilibrium for perfectly rational players?",
+        "correct_answer": "0"
+    },
+    {
+        "id": 24,
+        "category": "Game Theory",
+        "type": "text",
+        "question": "In a Centipede game with 100 rounds, when should a perfectly rational player choose to stop the game?",
+        "correct_answer": "first round"
+    },
+    {
+        "id": 25,
+        "category": "Game Theory",
+        "type": "text",
+        "question": "In a duel between Player A (100% accuracy) and Player B (50% accuracy), where B shoots first, what is B's best first move?",
+        "correct_answer": "shoot"
+    }
+]
